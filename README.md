@@ -4,7 +4,7 @@
 
 </div>
 
-## Getting Started
+## 🚩 Getting Started
 
 ### Environment
 
@@ -45,7 +45,7 @@ for the expected longitudinal annotation format.
 | BERT base uncased | CheXbert backbone | [Hugging Face](https://huggingface.co/google-bert/bert-base-uncased) |
 | RadGraph | Clinical relation evaluator | [PhysioNet](https://physionet.org/content/radgraph/1.0.0/) |
 
-## Training
+## 🧠 Training
 
 Stage 1 pretraining:
 
@@ -59,13 +59,13 @@ Stage 2 finetuning:
 bash script/MIMIC-CXR/talon_finetune.sh
 ```
 
-## Testing
+## 📝 Testing
 
 ```bash
 bash script/MIMIC-CXR/talon_test.sh
 ```
 
-## Acknowledgements
+## ❤️ Acknowledgements
 
 - [MLRG](https://github.com/mk-runner/MLRG): Some code and the MIMIC-CXR data
   organization are based on MLRG.
