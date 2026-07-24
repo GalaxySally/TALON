@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments and local configuration
+.venv/
+venv/
+env/
+.env
+.env.*
+*.key
+*.pem
+.idea/
+.vscode/
+
+# Training outputs and experiment tracking
+results/
+logs/
+lightning_logs/
+viz_output/
+tests/
+core
+core.*
+
+# Data and model artifacts are not distributed
+Datasets/*
+!Datasets/files/
+Datasets/files/*
+!Datasets/files/mimic-cxr/
+Datasets/files/mimic-cxr/*
+!Datasets/files/mimic-cxr/images/
+Datasets/files/mimic-cxr/images/*
+!Datasets/files/mimic-cxr/images/.gitkeep
+DataJSON/*
+!DataJSON/example_annotations.json
+!DataJSON/talon_view_embedding.json
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.tar.gz
+
+# Operating-system files
+.DS_Store
+Thumbs.db

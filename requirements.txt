@@ -1,0 +1,15 @@
+numpy==1.26.4
+pandas==2.2.3
+Pillow==11.0.0
+python-dateutil==2.9.0.post0
+PyYAML==6.0.2
+scikit-learn==1.5.2
+torch==2.3.1
+torchvision==0.18.1
+pytorch-lightning==2.6.5
+torchmetrics==1.9.0
+transformers==4.44.2
+radgraph==0.1.18
+pycocoevalcap==1.2
+overrides==3.1.0
+pytest==9.0.3

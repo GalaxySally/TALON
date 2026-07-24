@@ -1,0 +1,57 @@
+{
+  "train": [
+    {
+      "current_study": {
+        "subject_id": 100,
+        "study_id": 1002,
+        "date": "21000131",
+        "view": {
+          "PA": [
+            "p10/p100/s1002/current.jpg"
+          ]
+        },
+        "indication": "Follow-up examination.",
+        "finding": "No acute abnormality.",
+        "findings_factual_serialization": [
+          "no acute abnormality"
+        ]
+      },
+      "historical_studies": [
+        {
+          "subject_id": 100,
+          "study_id": 1001,
+          "date": "21000101",
+          "view": {
+            "PA": [
+              "p10/p100/s1001/prior.jpg"
+            ]
+          },
+          "indication": "Prior examination.",
+          "finding": "Mild opacity.",
+          "findings_factual_serialization": [
+            "mild opacity"
+          ],
+          "delta_t_days": 30
+        },
+        {
+          "subject_id": 100,
+          "study_id": 1000,
+          "date": "20990804",
+          "view": {
+            "AP": [
+              "p10/p100/s1000/older-prior.jpg"
+            ]
+          },
+          "indication": "Earlier examination.",
+          "finding": "Low lung volume.",
+          "findings_factual_serialization": [
+            "low lung volume"
+          ],
+          "delta_t_days": 180
+        }
+      ]
+    }
+  ],
+  "validate": [],
+  "test": []
+}
