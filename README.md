@@ -27,11 +27,10 @@ Datasets/files/mimic-cxr/images
 ```
 
 Place the processed longitudinal annotation at
-`DataJSON/talon_mimic_cxr.json`. The view-position mapping is provided as
-`DataJSON/talon_view_embedding.json`.
-
-See [`DataJSON/example_annotations.json`](DataJSON/example_annotations.json)
+`DataJSON/talon_mimic_cxr.json`. See [`DataJSON/example_annotations.json`](DataJSON/example_annotations.json)
 for the expected longitudinal annotation format.
+
+The view-position mapping is provided as `DataJSON/talon_view_embedding.json`.
 
 ### Model and Evaluation Checkpoints
 
