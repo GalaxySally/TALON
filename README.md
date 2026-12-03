@@ -44,7 +44,7 @@ The view-position mapping is provided as `DataJSON/talon_view_embedding.json`.
 | BERT base uncased | CheXbert backbone | [Hugging Face](https://huggingface.co/google-bert/bert-base-uncased) |
 | RadGraph | Clinical relation evaluator | [PhysioNet](https://physionet.org/content/radgraph/1.0.0/) |
 
-## 🧩 Model Checkpoints
+## ✅ Model Checkpoints
 
 | Dataset | Checkpoints | Generated Reports |
 | --- | --- | --- |
@@ -52,7 +52,6 @@ The view-position mapping is provided as `DataJSON/talon_view_embedding.json`.
 | **MIMIC-ABN** | [HuggingFace](https://huggingface.co/galaxysally/TALON/tree/main/checkpoints/mimic-abn) | [CSV](https://github.com/GalaxySally/TALON/blob/main/generated_reports/TALON_ABN_GR.csv) |
 
 > Generated reports contain `dicom_id` and TALON outputs only; reference reports can be recovered from MIMIC-CXR with PhysioNet access.
-> Because beam-search decoding is not fully deterministic, re-running the test may differ from the paper by about ±0.002.
 
 ## 🧠 Training
 
